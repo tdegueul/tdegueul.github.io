@@ -644,15 +644,15 @@
     <script src="js/bootstrap.min.js"></script>
     <script src="js/hugo-academic.js"></script>
     <script>
-      const videoIds = [
+      const detours = [
         'okM2R0yZNow', 'qmQDIOBWxwM', '1ZXR5761Gzc',
         'nWRaLmIrTJ8', '7I-HwuB-bes', 'gbvOHtfVCho',
         'Mdzy5RKn434', 'ZD_PSXyfgfk', 'qfezuimoLZk'
       ];
 
       document.querySelectorAll('a.serendipity').forEach(link => {
-        const index = Math.floor(Math.random() * videoIds.length);
-        link.href = 'https://www.youtube.com/watch?v=' + videoIds[index];
+        const index = Math.floor(Math.random() * detours.length);
+        link.href = 'https://www.youtube.com/watch?v=' + detours[index];
       });
     </script>
   </body>
