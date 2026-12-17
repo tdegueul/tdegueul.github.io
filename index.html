@@ -84,7 +84,7 @@
           </div>
           <div class="col-xs-12 col-md-8" itemprop="description">
             <p>
-              I am a <a href="https://www.youtube.com/watch?v=okM2R0yZNow">CNRS</a> researcher and head of the Progress group at <a href="https://www.youtube.com/watch?v=qmQDIOBWxwM">LaBRI</a> (Bordeaux, France).
+              I am a <a class="serendipity" href="https://www.cnrs.fr/en">CNRS</a> researcher and co-head of the Progress group at <a class="serendipity" href="https://www.labri.fr/">LaBRI</a> (Bordeaux, France).
               My research revolves around software and software languages, with a focus on evolution, modularity, and comprehension.
               I craft tools to help researchers analyze software and assist developers in evolving their codebases.
               More details in my <a href="pdf/cv-tdegueul.pdf">CV</a>.
@@ -97,7 +97,7 @@
               <li>AI &amp; SE</li>
               <li>Software language engineering and domain-specific languages</li>
             </ul>
-            <p>In past lives, I spent three years as a postdoctoral researcher with the <a href="https://www.youtube.com/watch?v=1ZXR5761Gzc">Software Analysis and Transformation group</a> at <a href="https://www.youtube.com/watch?v=nWRaLmIrTJ8">CWI</a> (Amsterdam, Netherlands) and completed my PhD as part of the <a href="https://www.youtube.com/watch?v=7I-HwuB-bes">DiverSE group</a> at <a href="https://www.youtube.com/watch?v=gbvOHtfVCho">IRISA</a> (Rennes, France).</p>
+            <p>In past lives, I spent three years as a postdoctoral researcher with the <a class="serendipity" href="https://www.cwi.nl/en/research/software-analysis-and-transformation/">Software Analysis and Transformation group</a> at <a class="serendipity" href="https://www.cwi.nl/">CWI</a> (Amsterdam, Netherlands) and completed my PhD as part of the <a class="serendipity" href="https://www.diverse-team.fr/">DiverSE group</a> at <a class="serendipity" href="https://www.irisa.fr/">IRISA</a> (Rennes, France).</p>
           </div>
         </div>
       </div>
@@ -643,5 +643,17 @@
     <script src="js/jquery-1.12.3.min.js"></script>
     <script src="js/bootstrap.min.js"></script>
     <script src="js/hugo-academic.js"></script>
+    <script>
+      const videoIds = [
+        'okM2R0yZNow', 'qmQDIOBWxwM', '1ZXR5761Gzc',
+        'nWRaLmIrTJ8', '7I-HwuB-bes', 'gbvOHtfVCho',
+        'Mdzy5RKn434', 'ZD_PSXyfgfk', 'qfezuimoLZk'
+      ];
+
+      document.querySelectorAll('a.serendipity').forEach(link => {
+        const index = Math.floor(Math.random() * videoIds.length);
+        link.href = 'https://www.youtube.com/watch?v=' + videoIds[index];
+      });
+    </script>
   </body>
 </html>
